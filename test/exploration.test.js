@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {discover,canExplore,isExplored,foundFor} from '../src/data/exploration.js';
+test('five rooms unlock in sequence, repeat visits preserve clues',()=>{let p={};assert(canExplore(p,0));assert(!canExplore(p,1));for(let i=0;i<5;i++){assert(canExplore(p,i));for(let j=0;j<4;j++)p={...p,exploration:discover(p,i,j)};assert(isExplored(p,i));p={...p,exploration:discover(p,i,0)};assert.equal(foundFor(p,i).length,4)}assert(!canExplore(p,5));assert(canExplore(p,0))});
+test('locked rooms and invalid objects cannot award discoveries',()=>{assert.deepEqual(discover({},2,0),{});assert.deepEqual(discover({},0,4),{})});
