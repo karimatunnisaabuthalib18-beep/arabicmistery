@@ -1,13 +1,8 @@
-PERBAIKAN AUDIO - Arabic Mystery v0.6.1
+Arabic Mystery v0.6.1 - versi audio ringkas (59 file, di bawah batas 100 file GitHub)
 
-Isi zip ini (timpa file dengan path yang sama di repo, jangan ubah yang lain):
-- src/utils/audio.js            : musik latar default AKTIF, pesan error lebih jelas
-- src/utils/storage.js          : default pengaturan musik AKTIF
-- src/components/AudioControls.jsx : teks pengaturan diperbarui
-- public/assets/audio/          : mystery.mp3 (musik) + ar-001..ar-107.mp3 (pelafalan Arab)
+107 suara Arab sekarang digabung jadi SATU file: public/assets/audio/voices.mp3
+(posisi tiap suara ada di src/data/voice-sprite.json). Musik latar: public/assets/audio/mystery.mp3.
+Musik latar aktif secara default; mulai setelah klik pertama.
 
-Catatan:
-- Upload lewat web GitHub dibatasi 100 file per sekali upload. Folder audio/arabic berisi 107 mp3,
-  jadi upload dalam 2 kali, atau pakai git push dari komputer.
-- Musik mulai setelah klik pertama di halaman (aturan browser).
-- Profil lama yang sudah menyimpan musik=mati: nyalakan di Pengaturan > Musik latar.
+Upload ke GitHub: hapus isi repo lama, lalu upload SEMUA isi folder ini ke root repo.
+Vercel: Framework Vite, Build Command npm run build, Output Directory dist.

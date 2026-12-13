@@ -17,7 +17,7 @@ Tanpa batas waktu, tanpa game over, percobaan tidak terbatas, feedback korektif,
 ## Teknologi
 React + Vite, CSS, LocalStorage tanpa database online, animasi ringan (CSS/Framer Motion sesuai kebutuhan), Lucide, jsPDF, HTML audio, WebP. GitHub dan Vercel. ZIP per versi. Tidak ada login; nama panggilan lokal. Data tidak sinkron lintas perangkat.
 ## Roadmap
-V0.1 fondasi; V0.2 story & environment; V0.3 11 game/55 tantangan; V0.4 skor & rewards; V0.5 audio & cinematic; V0.6 learning & certificate; V0.6.1 perluasan palet 12 warna; V0.9 QA dan finalisasi; V1.0 rilis dan publikasi. Implementasi V0.6.1 telah memuat 5 chapter, 11 mini-game, 55 tantangan, eksplorasi 5 ruangan, Book of Knowledge, rekap, sertifikat permainan, sistem reward, serta katalog 107 target pelafalan Arab. V0.9 mempertahankan fitur inti dan memprioritaskan validasi otomatis, kelengkapan aset audio lokal, build produksi, dan uji deployment. Lihat QA-REPORT.md untuk status pengujian dan gerbang rilis yang belum selesai.
+V0.1 fondasi; V0.2 story & environment; V0.3 11 game/55 tantangan; V0.4 skor & rewards; V0.5 audio & cinematic; V0.6 learning & certificate; V0.9 QA; V1.0 final dan publikasi. V0.1 mencakup prolog dan peta dasar sebagai tambahan awal. Bank soal, naskah audio, hotspot, dan aset final belum diproduksi. Semua perlu diuji pada perangkat nyata.
 
 ## Implementasi V0.2
 Mode eksplorasi sementara dengan 20 petunjuk (4 per ruangan); tidak mengubah rencana 55 tantangan resmi. Pembukaan ruangan berdasarkan penemuan seluruh petunjuk sementara, kemudian akan mengikuti hasil mini game pada V0.3. Aset SVG 2.5D dengan perspektif, gradasi, dan bayangan. Data profil menggunakan kunci penyimpanan V0.1 yang sama.
