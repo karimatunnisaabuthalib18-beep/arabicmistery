@@ -1,8 +1,15 @@
-Arabic Mystery v0.6.1 - versi audio ringkas (59 file, di bawah batas 100 file GitHub)
+Arabic Mystery V0.7 - Dasbor Guru & Siswa + audio ringkas
 
-107 suara Arab sekarang digabung jadi SATU file: public/assets/audio/voices.mp3
-(posisi tiap suara ada di src/data/voice-sprite.json). Musik latar: public/assets/audio/mystery.mp3.
-Musik latar aktif secara default; mulai setelah klik pertama.
+JUMLAH FILE: di bawah 100, jadi aman di-upload lewat web GitHub sekali jalan.
+Suara Arab digabung dalam satu file: public/assets/audio/voices.mp3 (posisi tiap suara: src/data/voice-sprite.json).
 
-Upload ke GitHub: hapus isi repo lama, lalu upload SEMUA isi folder ini ke root repo.
-Vercel: Framework Vite, Build Command npm run build, Output Directory dist.
+FITUR BARU
+- Dasbor Siswa  : menu "Dasbor Siswa" (muncul setelah siswa membuat profil).
+- Dasbor Guru   : menu "Dasbor Guru". Pertama kali: buat PIN 4-8 angka dan simpan kode pemulihan.
+- Siswa di perangkat lain: "Unduh laporan untuk guru" -> kirim berkas .json -> guru impor di Dasbor Guru > Ekspor & impor.
+
+DEPLOY
+1. Hapus isi repo lama, upload semua isi folder ini ke root repo.
+2. Vercel: Framework Vite, Build Command npm run build, Output Directory dist.
+
+CATATAN: data tersimpan di browser (localStorage) tiap perangkat. PIN guru adalah kunci lokal, bukan keamanan server.
